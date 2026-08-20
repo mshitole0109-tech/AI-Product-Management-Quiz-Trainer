@@ -1,0 +1,6 @@
+{
+  "name": "Case Study Quiz Trainer",
+  "description": "Desktop-first case study mock test and exam practice platform for Product Management and strategy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
